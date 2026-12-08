@@ -1,0 +1,1 @@
+"""Property usage metering example."""
